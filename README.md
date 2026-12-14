@@ -34,6 +34,10 @@ Free · No ads · No account needed · Phones and tablets (Android 8 or newer)
 
 InkLeaf checks for new versions by itself. When one is ready, it asks you, downloads it and installs it with one tap. Your books, notes and settings stay as they are. You can also check any time from the Library's **⋮** menu → **Check for updates**.
 
+## Support InkLeaf
+
+InkLeaf is free and has no ads. If it brings you good reading, you can support it on [Patreon](https://www.patreon.com/InkLeafReader).
+
 ## Contact
 
 Made by **Rashed** · [rashed@musician.org](mailto:rashed@musician.org)
